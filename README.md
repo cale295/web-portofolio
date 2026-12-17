@@ -1,51 +1,64 @@
-# Muhammad Vargas Cahyahdi — Portfolio
+<div align="center">
 
-Personal portfolio built with Next.js (App Router), TypeScript, and Tailwind CSS. Fully static, no backend or database. Deploy-ready for Vercel.
+# Muhammad Vargas Cahyadhi
 
-## Run it
+**Software Engineering Student & Frontend Developer**
 
-```bash
-npm install
-npm run dev      # http://localhost:3000
-npm run build    # production build (also syncs GitHub repositories)
-npm start        # serve the production build
-```
+*Tangerang, Banten, Indonesia*
 
-Requires Node.js 20 or newer.
+[![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-19-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
-## Project structure
+[GitHub](https://github.com/cale295) · [Email](mailto:vargascahyadi@gmail.com)
 
-```
-scripts/fetch-repos.mjs      Build-time GitHub sync -> src/data/repos.json
-public/cv/                   Put the CV PDF here
-src/data/profile.ts          All CV content (name, skills, experience, education)
-src/data/site.ts             Site URL, SEO title and description
-src/data/repos.json          Last GitHub snapshot (generated, safe to commit)
-src/lib/github.ts            Repo types, normalization, browser fallback fetch
-src/components/              Navbar, Hero, About, Skills, Experience, Projects, ...
-src/app/                     layout (metadata), page, sitemap, robots, icon, OG image
-```
+</div>
 
-## Updating GitHub repositories
+---
 
-Repositories are fetched from `https://api.github.com/users/cale295/repos` every time you run `npm run build` (the `prebuild` script), and saved to `src/data/repos.json`. On Vercel, every deploy refreshes them, so push a commit or click "Redeploy" after creating a new repository.
+## About Me
 
-To refresh the data without a full build: `npm run fetch:repos`.
+Hi, I'm **Muhammad Vargas Cahyadhi** — an Informatics Engineering student and Frontend Developer focused on building clean, responsive web and mobile interfaces, with a growing interest in UI/UX design and Software Quality Assurance.
 
-Fallbacks, in order:
+- **Experience:** Frontend Developer at *Dinas Komunikasi dan Informatika Kota Tangerang* (Oct 2025 – Feb 2026), building React.js interfaces, integrating CodeIgniter 4 RESTful APIs, and handling testing & debugging.
+- **Education:** Bachelor of Informatics Engineering at *Global Institute of Technology & Business* (2023 – Present); previously *SMKS Binong Permai* in Multimedia (2020 – 2023).
+- **Focus Areas:** Frontend engineering, web & mobile application development, interface implementation, and application testing.
 
-1. If GitHub is unreachable or rate-limited during a build, the previous `src/data/repos.json` is kept.
-2. If no snapshot exists yet, the browser fetches the repositories from GitHub directly, with loading, error (with retry), and empty states.
+### Core Skills
 
-Optional: set `GITHUB_TOKEN` (no scopes needed) in your environment to raise the API rate limit.
+| Area | Technologies & Tools |
+| :--- | :--- |
+| **Frontend** | React.js, Next.js, JavaScript, HTML5, CSS3 |
+| **Mobile** | Flutter, Android Studio |
+| **Backend & Database** | PHP, Laravel, PostgreSQL |
+| **Testing & QA** | Manual Testing, API Testing, Bug Reporting, SQL Testing |
+| **Design & Tools** | Figma, Canva, Adobe Photoshop, Git, GitHub, Postman |
 
-Display rules: empty repositories and the `cale295/cale295` profile README repository are hidden; forks are hidden by default and labelled "Fork" when included; repositories without a description show no description text.
+---
 
-## Replacing the CV
+## About This Website
 
-Copy your PDF to `public/cv/Muhammad-Vargas-Cahyahdi-CV.pdf` and rebuild. The "Download CV" button is disabled until that file exists. To use another file name, change `cvFile` in `src/data/profile.ts`.
+This repository hosts my personal portfolio website — a static, fast, dark-mode-first web application designed to present my profile, background, and public coding work in one place.
 
-## Before going live
+### What's Inside
 
-- Set `NEXT_PUBLIC_SITE_URL` to your real domain (see `.env.example`). Until then the canonical URL, Open Graph URL, sitemap, and robots.txt use a placeholder domain.
-- Add your CV PDF (above).
+- **Hero & Terminal Card** — A quick introduction paired with a terminal-style `profile.json` preview.
+- **About & Highlights** — A concise overview of my engineering background and areas of focus.
+- **Skills & Experience** — Structured breakdown of my technical stack, soft skills, and industry experience.
+- **GitHub Projects Explorer** — Automatically showcases my public GitHub repositories (`@cale295`) with search, language filtering, sorting by recent updates or stars, and live demo links.
+- **Education & Contact** — Academic background alongside direct contact links and a downloadable CV.
+
+### Built With
+
+- **Framework & UI:** Next.js 16 (App Router), React 19, TypeScript 5
+- **Styling & Typography:** Tailwind CSS 4, Geist Sans & Geist Mono
+- **SEO & Metadata:** Dynamic Open Graph image, sitemap, `robots.txt`, and JSON-LD `Person` schema
+
+---
+
+## Connect
+
+- **GitHub:** [github.com/cale295](https://github.com/cale295)
+- **Email:** [vargascahyadi@gmail.com](mailto:vargascahyadi@gmail.com)
+- **Location:** Tangerang, Banten, Indonesia

@@ -4,7 +4,7 @@
  */
 
 export const profile = {
-  name: "Muhammad Vargas Cahyahdi",
+  name: "Muhammad Vargas Cahyadhi",
   initials: "MVC",
   title: "Software Engineering Student & Frontend Developer",
   location: "Tangerang, Banten, Indonesia",
@@ -24,7 +24,7 @@ export const profile = {
     "Strong communication, teamwork, attention to detail, and problem-solving skills that support work in a dynamic environment.",
   ],
   // Cv file the visitor downloads. Place the PDF at public/cv/<this file name>.
-  cvFile: "Muhammad-Vargas-Cahyahdi-CV.pdf",
+  cvFile: "Muhammad-Vargas-Cahyadhi-CV.pdf",
 } as const;
 
 export const highlights = [

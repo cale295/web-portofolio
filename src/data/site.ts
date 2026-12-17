@@ -10,7 +10,7 @@ export const siteUrl: string = (
     : "https://your-domain.example")
 ).replace(/\/$/, "");
 
-export const siteTitle = "Muhammad Vargas Cahyahdi | Software Engineer Portfolio";
+export const siteTitle = "Muhammad Vargas Cahyadhi | Software Engineer Portfolio";
 
 export const siteDescription =
-  "Personal portfolio of Muhammad Vargas Cahyahdi, a Software Engineering student with experience in frontend development, web and mobile development, and software testing.";
+  "Personal portfolio of Muhammad Vargas Cahyadhi, a Software Engineering student with experience in frontend development, web and mobile development, and software testing.";
