@@ -15,7 +15,10 @@ export const metadata: Metadata = {
   keywords: [
     profile.name,
     "Software Engineering Student",
+    "Web Developer",
     "Frontend Developer",
+    "Quality Assurance",
+    "IT Support",
     "React.js",
     "Next.js",
     "Laravel",

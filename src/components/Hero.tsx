@@ -33,11 +33,11 @@ function Terminal() {
           {",\n  "}
           <span className="text-accent-2">&quot;focus&quot;</span>
           {": ["}
-          <span className="text-foreground">&quot;Frontend&quot;</span>
-          {", "}
           <span className="text-foreground">&quot;Web&quot;</span>
           {", "}
-          <span className="text-foreground">&quot;Mobile&quot;</span>
+          <span className="text-foreground">&quot;QA&quot;</span>
+          {", "}
+          <span className="text-foreground">&quot;IT Support&quot;</span>
           {"],\n  "}
           <span className="text-accent-2">&quot;stack&quot;</span>
           {": ["}

@@ -6,7 +6,7 @@
 export const profile = {
   name: "Muhammad Vargas Cahyadhi",
   initials: "MVC",
-  title: "Software Engineering Student & Frontend Developer",
+  title: "Software Engineering Student & IT Enthusiast",
   location: "Tangerang, Banten, Indonesia",
   email: "vargascahyadi@gmail.com",
   phone: "081219939081",
@@ -17,11 +17,11 @@ export const profile = {
     url: "https://github.com/cale295",
   },
   heroDescription:
-    "I build web and mobile applications with a focus on clean interfaces, with hands-on frontend experience in React.js and a growing interest in UI/UX and software quality assurance.",
+    "Software Engineering student with hands-on experience in web application development, software testing, and technical documentation. Interested in building reliable digital solutions, solving technical problems, and continuously learning new technologies.",
   summary: [
-    "Software Engineering student with experience in web application development and an interest in UI/UX and Quality Assurance.",
-    "Familiar with React.js, Laravel, Flutter, PostgreSQL, Git, and Postman, with hands-on experience in interface implementation, application testing, data processing, and documentation.",
-    "Strong communication, teamwork, attention to detail, and problem-solving skills that support work in a dynamic environment.",
+    "Software Engineering student with hands-on experience in web application development—including frontend development with React.js—and a strong interest in software testing, quality assurance, and technical documentation.",
+    "Familiar with React.js, Next.js, Laravel, Flutter, PostgreSQL, Git, and Postman, with practical experience in interface implementation, manual and API testing, bug reporting, data processing, and system documentation.",
+    "Alongside software development, interested in IT operations, IT administration, and data management, bringing strong communication, attention to detail, teamwork, and problem-solving skills to support reliable digital workflows.",
   ],
   // Cv file the visitor downloads. Place the PDF at public/cv/<this file name>.
   cvFile: "Muhammad-Vargas-Cahyadhi-CV.pdf",
@@ -30,19 +30,19 @@ export const profile = {
 export const highlights = [
   {
     label: "Software Engineering Student",
-    detail: "Bachelor of Informatics Engineering",
+    detail: "Bachelor of Software Engineering",
   },
   {
-    label: "Frontend Development Experience",
+    label: "Web & Frontend Development",
     detail: "Frontend Developer, Diskominfo Kota Tangerang",
   },
   {
-    label: "Web & Mobile Development",
-    detail: "React.js, Laravel, Flutter",
+    label: "Web & Mobile Stack",
+    detail: "React.js, Laravel, Flutter, PostgreSQL",
   },
   {
-    label: "UI/UX and Quality Assurance Interest",
-    detail: "Interface implementation and application testing",
+    label: "QA, Documentation & IT Ops",
+    detail: "Software testing, data processing, and IT administration",
   },
 ] as const;
 
@@ -99,7 +99,7 @@ export const experience = [
 export const education = [
   {
     school: "Global Institute of Technology & Business",
-    program: "Bachelor of Informatics Engineering",
+    program: "Bachelor of Software Engineering",
     period: "2023 – Present",
   },
   {

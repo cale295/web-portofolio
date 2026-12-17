@@ -2,7 +2,7 @@
 
 # Muhammad Vargas Cahyadhi
 
-**Software Engineering Student & Frontend Developer**
+**Software Engineering Student & IT Enthusiast**
 
 *Tangerang, Banten, Indonesia*
 
@@ -19,11 +19,11 @@
 
 ## About Me
 
-Hi, I'm **Muhammad Vargas Cahyadhi** — an Informatics Engineering student and Frontend Developer focused on building clean, responsive web and mobile interfaces, with a growing interest in UI/UX design and Software Quality Assurance.
+Hi, I'm **Muhammad Vargas Cahyadhi** — a Software Engineering student with hands-on experience in web application development, software testing, and technical documentation, with a strong interest in building reliable digital solutions and supporting IT operations.
 
 - **Experience:** Frontend Developer at *Dinas Komunikasi dan Informatika Kota Tangerang* (Oct 2025 – Feb 2026), building React.js interfaces, integrating CodeIgniter 4 RESTful APIs, and handling testing & debugging.
-- **Education:** Bachelor of Informatics Engineering at *Global Institute of Technology & Business* (2023 – Present); previously *SMKS Binong Permai* in Multimedia (2020 – 2023).
-- **Focus Areas:** Frontend engineering, web & mobile application development, interface implementation, and application testing.
+- **Education:** Bachelor of Software Engineering at *Global Institute of Technology & Business* (2023 – Present); previously *SMKS Binong Permai* in Multimedia (2020 – 2023).
+- **Focus Areas:** Web application development, frontend engineering, software testing & QA, technical documentation, IT operations, and data management.
 
 ### Core Skills
 
